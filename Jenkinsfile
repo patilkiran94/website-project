@@ -4,7 +4,7 @@ pipeline {
     DOCKERHUB_CREDS = credentials('dockerhub-creds')
     ARGOCD_PASS = credentials('argocd-creds')
     IMAGE = "karens0094/portfolio"
-    ARGOCD_SERVER = "10.51.5.134:<ARGOCD_PORT>"
+    ARGOCD_SERVER = "10.51.5.134:30652"
   }
   stages {
     stage('Checkout') {
