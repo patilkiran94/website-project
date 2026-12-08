@@ -1,0 +1,20 @@
+apiVersion: traefik.io/v1alpha1
+kind: Middleware
+metadata:
+  name: website-redirect
+  namespace: website
+spec:
+  redirectRegex:
+    regex: '^(https?://[^/]+)/website$'
+    replacement: '${1}/website/'
+    permanent: true
+---
+apiVersion: traefik.io/v1alpha1
+kind: Middleware
+metadata:
+  name: website-strip
+  namespace: website
+spec:
+  stripPrefix:
+    prefixes:
+      - /website
