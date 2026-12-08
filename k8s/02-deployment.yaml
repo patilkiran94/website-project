@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: website
-          image: karens0094/portfolio:4.0
+          image: karens0094/portfolio:4
           imagePullPolicy: Always
           ports:
             - containerPort: 80
