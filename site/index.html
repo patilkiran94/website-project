@@ -5,8 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kiran Patil | Cloud & DevOps Engineer</title>
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/style-3d.css" />
 </head>
 <body>
+
+<div id="scene-canvas"></div>
 
 <header class="navbar">
   <div class="logo">Kiran Patil</div>
@@ -19,155 +22,99 @@
   </nav>
 </header>
 
-<section id="home" class="hero">
-  <div class="feathers">
-    <svg class="feather feather-1" viewBox="0 0 64 64"><path d="M32 2C20 10 10 24 8 40c-1 8 2 16 8 20 4-10 8-20 16-28 6-6 14-10 22-12-8-2-16-6-22-18Z" fill="#00e5ff" opacity="0.5"/></svg>
-    <svg class="feather feather-2" viewBox="0 0 64 64"><path d="M32 2C20 10 10 24 8 40c-1 8 2 16 8 20 4-10 8-20 16-28 6-6 14-10 22-12-8-2-16-6-22-18Z" fill="#2979ff" opacity="0.4"/></svg>
-    <svg class="feather feather-3" viewBox="0 0 64 64"><path d="M32 2C20 10 10 24 8 40c-1 8 2 16 8 20 4-10 8-20 16-28 6-6 14-10 22-12-8-2-16-6-22-18Z" fill="#00e5ff" opacity="0.35"/></svg>
-    <svg class="feather feather-4" viewBox="0 0 64 64"><path d="M32 2C20 10 10 24 8 40c-1 8 2 16 8 20 4-10 8-20 16-28 6-6 14-10 22-12-8-2-16-6-22-18Z" fill="#2979ff" opacity="0.45"/></svg>
-  </div>
-  <div class="hero-text">
-    <h1>Hi, I'm <span>Kiran</span> 👋</h1>
-    <p>Senior Engineer @ Emergys · AWS Certified Solutions Architect – Associate</p>
-    <p class="sub">AWS Infrastructure · SAP-on-AWS · DevOps & SRE · Linux · Observability</p>
-    <p class="sub">📍 Pune, Maharashtra, India</p>
-    <div class="btn-row">
+<div class="scroll-space">
+
+  <section id="home" class="content-section">
+    <h1>Hi, I'm <span style="color:#00e5ff">Kiran</span> 👋</h1>
+    <p style="margin:10px 0;font-size:1.1rem;color:#cfd8dc">Senior Engineer @ Emergys · AWS Certified Solutions Architect – Associate</p>
+    <p style="color:#90a4ae">AWS Infrastructure · SAP-on-AWS · DevOps & SRE · Linux · Observability</p>
+    <p style="color:#90a4ae">📍 Pune, Maharashtra, India</p>
+    <div class="btn-row" style="margin-top:20px">
       <a class="btn" href="https://www.linkedin.com/in/kiran-patil-8a9148104/" target="_blank">LinkedIn</a>
       <a class="btn btn-outline" href="https://github.com/patilkiran94" target="_blank">GitHub</a>
     </div>
-  </div>
+  </section>
 
-  <div class="hero-graphic">
-    <div class="orbit">
-      <div class="icon">AWS</div>
-      <div class="icon">🐳</div>
-      <div class="icon">K8s</div>
-      <div class="icon">CI/CD</div>
+  <section id="about" class="content-section">
+    <h2 style="color:#00e5ff;margin-bottom:20px">About me</h2>
+    <p style="color:#cfd8dc;line-height:1.6;max-width:800px">
+      Results-driven cloud and DevOps engineer with 7+ years in IT. I design, deploy and automate
+      scalable, highly available SaaS infrastructure on AWS, and run SAP workloads
+      (S/4HANA, ECC, Solution Manager) on it for enterprise clients.
+    </p>
+    <ul class="highlights" style="margin-top:20px">
+      <li>⚡ Improved deployment speed by <b>40%</b> by optimising CI/CD pipelines with Jenkins and GitHub Actions</li>
+      <li>📈 Maintained <b>99.95% uptime</b> through proactive monitoring with Datadog, CloudWatch and Prometheus</li>
+      <li>☁️ Led on-prem to AWS migrations and a combined AWS + Datto RMM/EDR implementation</li>
+      <li>🏅 40+ certifications across cloud, DevOps and security</li>
+    </ul>
+    <div class="chip-group" style="margin-top:20px">
+      <span class="chip">AWS</span><span class="chip">Kubernetes</span><span class="chip">Docker</span>
+      <span class="chip">Terraform</span><span class="chip">Jenkins</span><span class="chip">ArgoCD</span>
+      <span class="chip">Prometheus</span><span class="chip">Grafana</span><span class="chip">Loki</span>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="about" class="section">
-  <h2>About me</h2>
-  <p class="about-text">
-    Results-driven cloud and DevOps engineer with 7+ years in IT. I design, deploy and automate
-    scalable, highly available SaaS infrastructure on AWS, and run SAP workloads
-    (S/4HANA, ECC, Solution Manager) on it for enterprise clients.
-  </p>
-  <ul class="highlights">
-    <li>⚡ Improved deployment speed by <b>40%</b> by optimising CI/CD pipelines with Jenkins and GitHub Actions</li>
-    <li>📈 Maintained <b>99.95% uptime</b> through proactive monitoring with Datadog, CloudWatch and Prometheus</li>
-    <li>☁️ Led on-prem to AWS migrations and a combined AWS + Datto RMM/EDR implementation</li>
-    <li>🎓 Mentor junior engineers and collaborate across cross-functional teams</li>
-    <li>🌱 Deepening skills in Kubernetes observability, GitOps and LLM observability</li>
-    <li>🏅 40+ certifications across cloud, DevOps and security</li>
-  </ul>
-
-  <h3 class="sub-heading">Tech stack</h3>
-  <div class="chip-group">
-    <span class="chip">AWS</span><span class="chip">SAP on AWS</span><span class="chip">Azure</span>
-    <span class="chip">IBM Cloud</span><span class="chip">VMware</span>
-    <span class="chip">Terraform</span><span class="chip">Ansible</span><span class="chip">CloudFormation</span>
-    <span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Helm</span><span class="chip">ArgoCD</span>
-    <span class="chip">Jenkins</span><span class="chip">GitHub Actions</span><span class="chip">Git</span><span class="chip">Maven</span>
-    <span class="chip">Prometheus</span><span class="chip">Grafana</span><span class="chip">Loki</span>
-    <span class="chip">Datadog</span><span class="chip">CloudWatch</span>
-    <span class="chip">Linux</span><span class="chip">Ubuntu</span><span class="chip">RHEL</span>
-    <span class="chip">Nginx</span><span class="chip">Apache</span><span class="chip">Tomcat</span>
-    <span class="chip">Bash</span><span class="chip">Python</span><span class="chip">PowerShell</span>
-    <span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">Oracle</span><span class="chip">DynamoDB</span>
-  </div>
-</section>
-
-<section id="projects" class="section">
-  <h2>Featured Projects</h2>
-  <div class="cards">
-    <a class="card" href="https://github.com/patilkiran94/k8s-monitoring-project" target="_blank">
-      <h4>k8s-monitoring-project</h4>
-      <p>Flask demo app with a full metrics and logging stack on a two-node kubeadm cluster</p>
-      <span class="tag">Kubernetes · Prometheus · Grafana · Loki · Alloy</span>
-    </a>
-    <a class="card" href="https://github.com/patilkiran94/ai-k8s-platform" target="_blank">
-      <h4>ai-k8s-platform</h4>
-      <p>Local AI platform serving an LLM through an API on Kubernetes</p>
-      <span class="tag">Ollama · FastAPI · kind · Docker</span>
-    </a>
-    <a class="card" href="https://github.com/patilkiran94/RAG-Research-Assistant-on-AWS-Bedrock" target="_blank">
-      <h4>RAG Research Assistant</h4>
-      <p>Retrieval-augmented research assistant built on AWS Bedrock</p>
-      <span class="tag">AWS Bedrock · RAG · Python</span>
-    </a>
-    <a class="card" href="https://github.com/patilkiran94/devops-demo" target="_blank">
-      <h4>devops-demo</h4>
-      <p>Hands-on DevOps demo covering build, containerise and deploy</p>
-      <span class="tag">CI/CD · Docker</span>
-    </a>
-    <a class="card" href="https://github.com/patilkiran94/Master-DevOps" target="_blank">
-      <h4>Master-DevOps</h4>
-      <p>DevOps learning notes and practice work</p>
-      <span class="tag">DevOps · Linux · Cloud</span>
-    </a>
-    <a class="card" href="https://github.com/patilkiran94/wordpress-lamp-" target="_blank">
-      <h4>wordpress-lamp-</h4>
-      <p>WordPress deployed on a LAMP stack</p>
-      <span class="tag">Linux · Apache · MySQL · PHP</span>
-    </a>
-  </div>
-</section>
-
-<section id="experience" class="section">
-  <h2>Experience</h2>
-  <div class="timeline">
-    <div class="tl-item">
-      <span class="tl-period">Apr 2025 – Present</span>
-      <h4>Senior Engineer — Emergys, Pune</h4>
+  <section id="projects" class="content-section">
+    <h2 style="color:#00e5ff;margin-bottom:20px">Featured Projects</h2>
+    <div class="cards">
+      <a class="card" href="https://github.com/patilkiran94/k8s-monitoring-project" target="_blank">
+        <h4>k8s-monitoring-project</h4>
+        <p>Flask demo app with a full metrics and logging stack on a two-node kubeadm cluster</p>
+        <span class="tag">Kubernetes · Prometheus · Grafana · Loki · Alloy</span>
+      </a>
+      <a class="card" href="https://github.com/patilkiran94/ai-k8s-platform" target="_blank">
+        <h4>ai-k8s-platform</h4>
+        <p>Local AI platform serving an LLM through an API on Kubernetes</p>
+        <span class="tag">Ollama · FastAPI · kind · Docker</span>
+      </a>
+      <a class="card" href="https://github.com/patilkiran94/RAG-Research-Assistant-on-AWS-Bedrock" target="_blank">
+        <h4>RAG Research Assistant</h4>
+        <p>Retrieval-augmented research assistant built on AWS Bedrock</p>
+        <span class="tag">AWS Bedrock · RAG · Python</span>
+      </a>
     </div>
-    <div class="tl-item">
-      <span class="tl-period">Apr 2023 – Apr 2025</span>
-      <h4>System Engineer — Emergys, Pune</h4>
-    </div>
-    <div class="tl-item">
-      <span class="tl-period">Oct 2022 – Apr 2023</span>
-      <h4>Engineer — Emergys, Pune</h4>
-    </div>
-    <div class="tl-item">
-      <span class="tl-period">Apr 2022 – Sep 2022</span>
-      <h4>AWS Cloud Engineer — Cravita Technologies, Pune</h4>
-    </div>
-    <div class="tl-item">
-      <span class="tl-period">Feb 2017 – Dec 2020</span>
-      <h4>Technical Support Engineer — Speedcast, Selangor, Malaysia</h4>
-    </div>
-  </div>
+  </section>
 
-  <h3 class="sub-heading">Certifications</h3>
-  <ul class="cert-list">
-    <li>AWS Certified Solutions Architect – Associate (SAA-C03)</li>
-    <li>AWS for SAP (BYOL) Learning Plan</li>
-    <li>Kaseya Certified Technician in Datto EDR and Datto RMM</li>
-    <li>Site Reliability Engineer Learning Path</li>
-    <li>LLM Observability: Metrics & Traces Learning Path</li>
-    <li>Datadog: Cloud Security Engineer and Kubernetes Monitoring Learning Paths</li>
-    <li>Kubernetes on AWS EKS & ArgoCD (TrainWithShubham)</li>
-    <li>LFS169: Introduction to GitOps (Linux Foundation)</li>
-    <li>IBM Cloud Essentials</li>
-    <li>Tata Group – Cybersecurity Analyst Job Simulation</li>
-  </ul>
+  <section id="experience" class="content-section">
+    <h2 style="color:#00e5ff;margin-bottom:20px">Experience</h2>
+    <div class="timeline">
+      <div class="tl-item">
+        <span class="tl-period">Apr 2025 – Present</span>
+        <h4>Senior Engineer — Emergys, Pune</h4>
+      </div>
+      <div class="tl-item">
+        <span class="tl-period">Apr 2023 – Apr 2025</span>
+        <h4>System Engineer — Emergys, Pune</h4>
+      </div>
+      <div class="tl-item">
+        <span class="tl-period">Feb 2017 – Dec 2020</span>
+        <h4>Technical Support Engineer — Speedcast, Malaysia</h4>
+      </div>
+    </div>
+  </section>
 
-  <h3 class="sub-heading">Education</h3>
-  <p class="about-text">B.E. Electronics and Telecommunication Engineering, Shivaji University
-    (ATS's Sanjay Bhokare College of Engineering, Miraj), 2011 – 2015</p>
-</section>
+  <section id="contact" class="content-section">
+    <h2 style="color:#00e5ff;margin-bottom:20px">Let's connect</h2>
+    <p style="color:#cfd8dc">Cloud architecture, SAP on AWS, DevOps and observability.</p>
+    <div class="btn-row" style="margin-top:20px">
+      <a class="btn" href="https://www.linkedin.com/in/kiran-patil-8a9148104/" target="_blank">Message me on LinkedIn</a>
+      <a class="btn btn-outline" href="https://github.com/patilkiran94" target="_blank">View GitHub</a>
+    </div>
+    <p style="margin-top:40px;color:#607d8b;font-size:0.85rem">© 2026 Kiran Patil</p>
+  </section>
 
-<footer id="contact">
-  <p>Let's connect — cloud architecture, SAP on AWS, DevOps and observability.</p>
-  <div class="btn-row">
-    <a class="btn" href="https://www.linkedin.com/in/kiran-patil-8a9148104/" target="_blank">Message me on LinkedIn</a>
-    <a class="btn btn-outline" href="https://github.com/patilkiran94" target="_blank">View GitHub</a>
-  </div>
-  <p class="copyright">© 2026 Kiran Patil</p>
-</footer>
+</div>
 
-<script src="js/script.js"></script>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+  }
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script type="module" src="js/scene-3d.js"></script>
 </body>
 </html>
